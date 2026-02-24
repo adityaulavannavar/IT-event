@@ -3,8 +3,8 @@
     "version": "1.0.0",
     "private": true,
     "scripts": {
-        "start": "cd backend && npm start",
-        "dev": "cd backend && npm run dev",
-        "install": "cd backend && npm install"
+        "start": "npm start --prefix backend",
+        "dev": "npm run dev --prefix backend",
+        "setup": "npm install --prefix backend"
     }
 }
