@@ -83,3 +83,4 @@ Update `public.round_timers.timer_minutes`.
 - Confirm `SUPABASE_URL` + `SUPABASE_SERVICE_ROLE_KEY` are set
 - Check deployment logs for the first failing request
 
+# IT-event
